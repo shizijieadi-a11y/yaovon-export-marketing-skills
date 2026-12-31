@@ -1,0 +1,4 @@
+interface:
+  display_name: "Export Product Page"
+  short_description: "Write product pages from verified specs"
+  default_prompt: "Use $export-product-page to turn these specifications into a product page for buyers."

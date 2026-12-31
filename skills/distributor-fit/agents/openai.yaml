@@ -1,0 +1,4 @@
+interface:
+  display_name: "Distributor Fit"
+  short_description: "Check distributor fit and missing evidence"
+  default_prompt: "Use $distributor-fit to review these companies against my channel requirements."

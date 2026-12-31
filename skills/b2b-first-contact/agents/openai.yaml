@@ -1,0 +1,4 @@
+interface:
+  display_name: "B2B First Contact"
+  short_description: "Draft a first email using verified facts"
+  default_prompt: "Use $b2b-first-contact to draft a short introduction from these verified facts."
